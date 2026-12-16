@@ -1,14 +1,14 @@
 # Free 30-Row Buyer Preview
 
-This folder is reserved for the public 30-row buyer preview of the full US Energy & Utilities Interconnection Queue Dataset (2026 edition).
+This folder contains the 30-record, 11-field public sample from the US Energy & Utilities dataset.
 
-**Preview formats:** Excel, CSV and JSON.
+- [CSV preview](US_Energy_Utilities_30_Row_Preview.csv)
+- Excel workbook: upload the prepared `US_Energy_Utilities_30_Row_Preview.xlsx` here.
+- JSON preview: upload the prepared `US_Energy_Utilities_30_Row_Preview.json` here.
 
-The preview is for reviewing schema, field names and representative source records. It is not a statistically representative sample and must not be used to infer full-dataset distributions.
+## Disclaimer
+This is a limited, source-derived sample provided for evaluation and informational purposes only. It may contain omissions, transcription or interpretation errors. IT Altitudes Inc. makes no warranty regarding completeness, accuracy, current status, merchantability, fitness for a particular purpose, or suitability for engineering, permitting, procurement, investment or operational decisions. Users must independently verify material information against original source documents and relevant authorities.
 
-The complete 38,201-record buyer kit is sold separately and is not included in this repository.
+Source-document references are provided for traceability. Underlying documents may have separate copyright, confidentiality and reuse terms. This preview does not grant rights to redistribute the underlying documents or third-party material. Third-party names do not imply endorsement.
 
-## Publication status
-
-The exact approved 30-row preview files have not yet been committed to this folder. They should be uploaded here before download links are advertised in the main README.
-
+The full commercial buyer kit is distributed separately and is not included here.
