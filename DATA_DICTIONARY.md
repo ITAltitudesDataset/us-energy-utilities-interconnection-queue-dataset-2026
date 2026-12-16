@@ -1,19 +1,95 @@
-# Data Dictionary — Public 30-Row Preview
+# Data Dictionary — 30 Original Source Fields
 
-| Field | Description |
-|---|---|
-| `Sample_Record_ID` | Identifier assigned to the sample row |
-| `Project_Name` | Project name represented by the record |
-| `State` | State-level location |
-| `Technology` | Project technology category |
-| `Record_Category` | Category of the project-related information |
-| `Source_Derived_Information` | Descriptive information captured from the cited source |
-| `Dataset_Domain` | Domain grouping for the information |
-| `Source_Document` | Source-document reference |
-| `Source_Document_Date` | Source-document date where supplied |
-| `Masking_Note` | Details withheld or generalized in this sample |
-| `Prepared_By` | Preparation attribution |
+The field names and descriptions below are reproduced from the buyer workbook. Refer to the LBNL source publication for authoritative context and definitions.
 
-Each row represents one project-related sample record, not necessarily one distinct project. Multiple rows can describe different information categories for the same project.
+### `q_id`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
 
-The workbook also includes a README worksheet explaining the sample structure, masking approach and suggested use.
+### `q_status`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `q_date`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `prop_date`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `on_date`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `wd_date`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `ia_date`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `IA_phase_raw`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `IA_phase_clean`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `county`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `state`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `fips_code`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `poi_name`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `region`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `project_name`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `utility`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `entity`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `developer`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `cluster`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `service`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `project_type`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `type_1`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `type_2`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `type_3`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `type_clean`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `mw_1`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `mw_2`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `mw_3`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `q_year`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+### `prop_year`
+See source data dictionary in the commercial buyer workbook for the full source definition and field-specific notes.
+
+The public preview preserves the original 30-field schema. Missing values should not be interpreted as zero. Date and capacity values should be interpreted using the source definitions and units.
