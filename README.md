@@ -67,7 +67,7 @@ The preview folder currently contains its publication guide. The approved 30-row
 - [Source and methodology](SOURCE_AND_METHODOLOGY.md)
 - [License and attribution](LICENSE)
 - [Buyer usage guide](BUYER_GUIDE.md)
-- [Python analysis notebook](notebooks/US_Energy_Utilities_Queue_Analysis.ipynb)
+- [Python analysis notebook](notebooks/US_Energy_Utilities_30_Row_Preview_Analysis.ipynb)
 - [Notebook instructions](notebooks/README.md)
 - [Visual assets](VISUALS.md)
 - [Citation metadata](CITATION.cff)
