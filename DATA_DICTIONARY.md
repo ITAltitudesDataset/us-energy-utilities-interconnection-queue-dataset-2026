@@ -1,4 +1,6 @@
-# Data Dictionary — 30-Row Preview
+# Data Dictionary — 30-Row Public-Review Sample
+
+This dictionary describes the 11 fields in the public-review sample only. It is not the 30-field dictionary for the commercial interconnection queue dataset.
 
 | Field | Description |
 |---|---|
