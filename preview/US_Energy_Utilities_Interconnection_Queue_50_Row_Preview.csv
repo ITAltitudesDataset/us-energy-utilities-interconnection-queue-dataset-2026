@@ -1,2 +1,0 @@
-Sample_Record_ID,entity,q_id,project_name,state,technology,capacity_mw,status,queue_date,withdrawal_date,commercial_operating_date,developer,region
-1,Example Entity,EX-001,Sample Solar Project,CA,Solar,100,Active,2024-01-01,,,Example Developer,West
