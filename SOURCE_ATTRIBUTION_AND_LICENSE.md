@@ -1,9 +1,21 @@
-# Source Attribution and Reuse Notice
+# Source Attribution and License
 
-This public preview contains summarized, source-derived project information and source-document references. Refer to the `Source_Document` and `Source_Document_Date` fields for the references associated with individual records.
+## Primary source
 
-This repository does not reproduce the complete source documents. Some details are generalized or withheld as described in `Masking_Note`.
+Lawrence Berkeley National Laboratory (LBNL) and GridTracker, *Queued Up: 2026 Edition*, May 2026. The source workbook covers interconnection queue requests through 2025-12-31.
 
-Before redistributing or reusing any source-derived information, users should review the rights, terms, copyright notices and license conditions applicable to the original source documents. This repository does not assert that every underlying source document is licensed for unrestricted redistribution.
+- LBNL resource: https://emp.lbl.gov/queues
+- Publication: https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+- Source data license: Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-Preparation attribution in the sample: **IT Altitudes Inc.**
+## Suggested attribution
+
+“Source: Lawrence Berkeley National Laboratory and GridTracker, *Queued Up* data file (2026 edition). CC BY 4.0. Reformatted and packaged by IT Altitudes Inc.”
+
+## Scope of this repository
+
+This repository contains documentation, a Python notebook and a limited 30-row buyer preview. The complete 38,201-record commercial buyer kit is distributed separately and is not included here.
+
+## Rights and independence
+
+The underlying source data remains subject to its source license and attribution requirements. IT Altitudes branding, packaging and documentation do not imply endorsement by LBNL, GridTracker, the U.S. Department of Energy or any transmission provider. Users should consult the original source notices for reuse conditions.
