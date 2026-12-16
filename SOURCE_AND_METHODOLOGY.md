@@ -1,15 +1,20 @@
-# Source References and Preparation Notes
+# Source and Methodology
 
-The public sample contains project-related descriptive information attributed to source documents named in the `Source_Document` field. The corresponding `Source_Document_Date` field records the date where provided.
+## Source
 
-The `Source_Derived_Information` field contains concise descriptions captured from those source references. The sample is organized by project, state, technology, record category and dataset domain.
+Lawrence Berkeley National Laboratory and GridTracker, *Queued Up: 2026 Edition* (May 2026). The source extract covers queue requests through 2025-12-31.
 
-## Masking
+- Publication: https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+- LBNL queues page: https://emp.lbl.gov/queues
 
-The `Masking_Note` field records information withheld or generalized in the supplied sample. Examples include selected site and sponsor details, parcel identifiers, detailed design drawings, electrical topology, individual contacts, cost values, equipment identifiers and other sensitive or overly detailed material.
+## Scope
 
-Withheld information has not been inferred, recreated or supplemented.
+The dataset is a project/request-level extract of U.S. bulk-power transmission interconnection queue requests for generation. It is not a registry of completed power plants. It includes active, withdrawn, suspended, operational and unknown-status requests. Load interconnection and distribution-connected / behind-the-meter projects are outside the stated scope.
+
+## Preparation
+
+The buyer package retains 30 original source fields and includes summary views by status, technology, region, state and annual queue-entry year. Missing source values are labeled in the buyer-facing records view; values have not been inferred. QA identified repeated `entity + q_id` pairs; these were retained rather than deduplicated because the observed key is not unique in this extract and repeated rows are not necessarily exact duplicates.
 
 ## Limitations
 
-The sample is a dated, source-referenced information extract. It is not a live project-status feed and should not be treated as a substitute for the cited source documents. Verify current status and technical details with primary sources before relying on them.
+This is a static historical snapshot, not a live feed. Proposed online dates can change. Queue status and project attributes should be independently verified before consequential use. Queue MW is not available grid capacity or guaranteed operational generation.
