@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the source dataset and this repository."
+title: "US Energy & Utilities Interconnection Queue Dataset — Public Preview"
+type: dataset
+authors:
+  - name: "IT Altitudes Inc."
+    affiliation: "IT Altitudes"
+version: "2026"
+date-released: "2026-12-16"
+url: "https://github.com/ITAltitudesDataset/us-energy-utilities-interconnection-queue-dataset-2026"
