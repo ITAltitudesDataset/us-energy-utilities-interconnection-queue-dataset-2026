@@ -1,24 +1,20 @@
-# Buyer Guide
+# Buyer Usage Guide
 
-## Public preview
+## Start here
 
-This repository contains a limited 50-row preview intended to help prospective users inspect the sample structure and assess whether the dataset fits their research workflow.
+Use the 30-row preview to inspect the source field structure and sample values. Use the full buyer workbook for the complete 38,201-record extract and supporting summary sheets.
 
-Available formats:
-- Excel (`.xlsx`)
-- CSV (`.csv`)
-- JSON (`.json`)
+## Recommended workflow
 
-## Full commercial package
+1. Read the Executive Summary and this guide before analysis.
+2. Use the Queue Records sheet as the row-level source table.
+3. Consult the Data Dictionary before interpreting fields.
+4. Use `entity` together with `q_id` as a source identifier candidate, but note that 135 repeated pairs were found; it is not unique in this extract.
+5. Treat `q_date`, `prop_date`, `on_date`, `wd_date` and `ia_date` as date fields. Check the exported file's representation before parsing.
+6. Treat `mw_1`, `mw_2` and `mw_3` as source-reported MW fields; missing values are not zero.
+7. Use summary sheets for descriptive comparisons and document any filters or exclusions.
+8. Verify important project status, capacity, developer identity and interconnection details with primary sources.
 
-The complete curated package contains 38,201 records and 30 original source fields. The full dataset is distributed separately and is not included in this public repository.
+## Interpretation cautions
 
-Product page: https://italtitudes.gumroad.com/l/jzrbp
-
-## Before using the data
-
-Read `README.md`, `DATA_QUALITY_REPORT.md`, `SOURCE_AND_METHODOLOGY.md`, and `SOURCE_ATTRIBUTION_AND_LICENSE.md`. In particular, note the historical queue scope, missing descriptive fields, and repeated `entity + q_id` pairs.
-
-## Support
-
-IT Altitudes dataset support: support@italtitudesdataset.zohodesk.in
+Queue presence is not proof of project approval, financing, construction or commercial operation. Proposed dates may change. The dataset is historical, not live.
