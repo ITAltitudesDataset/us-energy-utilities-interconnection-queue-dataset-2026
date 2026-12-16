@@ -1,58 +1,92 @@
-# US Energy & Utilities Dataset — Public Preview
+<div align="center">
 
-**30 sample records | 11 fields | Excel, CSV and JSON preview formats**
+![IT Altitudes — US Energy & Utilities Interconnection Queue Dataset 2026](assets/github-banner.jpg)
 
-This repository provides a limited public sample of project-related information for selected U.S. energy and utility projects. Records capture project identity, state, technology, record category, source-derived descriptions, dataset domain, source-document references and dates, masking notes, and preparation attribution.
+# US Energy & Utilities Interconnection Queue Dataset — 2026 Edition
 
-**This is a 30-row preview only. The final commercial buyer kit is not published in this repository.**
+**38,201 records · 30 original source fields · 57 transmission entities · 52 state/area codes · 9 regions**
 
-## Preview contents
+[Explore the 30-row preview](preview/) · [Full dataset product](https://italtitudes.gumroad.com/l/jzrbp)
 
-- `preview/US_Energy_Utilities_30Row_Sample_XL.xlsx` — Excel workbook with the sample and a README worksheet.
-- `preview/US_Energy_Utilities_30Row_Sample_CSV.csv` — 30-row CSV.
-- `preview/US_Energy_Utilities_30Row_Sample_JSON.json` — 30-record JSON.
+</div>
 
-## Sample structure
+## Overview
 
-| Field | Description |
-|---|---|
-| `Sample_Record_ID` | Identifier for each sample row |
-| `Project_Name` | Project name represented by the record |
-| `State` | State-level location |
-| `Technology` | Technology category |
-| `Record_Category` | Type of project information captured |
-| `Source_Derived_Information` | Descriptive information derived from the cited source |
-| `Dataset_Domain` | Grouping for the information type |
-| `Source_Document` | Source-document reference |
-| `Source_Document_Date` | Date of the source document where provided |
-| `Masking_Note` | Details withheld or generalized in the sample |
-| `Prepared_By` | Preparation attribution |
+A curated, structured reference extract of U.S. bulk-power **transmission-connected generation interconnection queue requests**, based on Lawrence Berkeley National Laboratory (LBNL) and GridTracker’s *Queued Up: 2026 Edition*. The full extract covers queue requests through **2025-12-31** and queue-entry years **1995–2025**.
 
-## Projects represented in the sample
+This repository describes the full commercial dataset and provides a limited **30-row buyer preview**. The full 38,201-record buyer kit is sold separately and is not included here.
 
-The 30 records include entries relating to Powell Creek Solar, Aurora Solar / PJM Queue AE2-072, Arche Solar, and the Tehachapi Wind Energy Storage Project.
+## Full dataset coverage
 
-## Intended evaluation use
+- 38,201 queue-request records and 30 original source fields.
+- 57 transmission-provider entities, 52 state/area codes and 9 regions.
+- Queue status, request and proposed dates, geography, provider, study phase, service type, resource technology and source-reported capacity fields.
+- Summary views by status, technology, region, state and queue-entry year in the commercial buyer kit.
+- Excel, CSV, JSON and Parquet delivery formats, as described in the buyer package.
 
-Use this preview to assess:
-- project and technology coverage in the sample;
-- the record-category and dataset-domain structure;
-- source-document traceability;
-- the style of source-derived descriptions; and
-- the masking notes and information boundaries.
+## Free 30-row buyer preview
 
-## Masking and limitations
+The `preview/` folder contains the same 30 sample records in Excel, CSV and JSON. The sample is for schema and content evaluation; it is not a statistical sample and does not represent the complete dataset.
 
-The `Masking_Note` field describes details withheld or generalized in the supplied sample, such as selected site, sponsor, parcel, grid-configuration, equipment, or cost details. Omitted information has not been inferred or reconstructed. The sample is not a substitute for reviewing the cited source documents.
+- [Excel preview](preview/US_Energy_Utilities_30_Row_Preview.xlsx)
+- [CSV preview](preview/US_Energy_Utilities_30_Row_Preview.csv)
+- [JSON preview](preview/US_Energy_Utilities_30_Row_Preview.json)
 
-Project descriptions, capacity figures, site details and technical information must be interpreted in the context of their cited source documents and dates. Verify current project status and technical specifications against primary sources before operational, engineering or investment decisions.
+## Dataset facts
 
-## Commercial dataset
+| Metric | Full dataset |
+|---|---:|
+| Queue-request records | 38,201 |
+| Original source fields | 30 |
+| Transmission-provider entities | 57 |
+| State/area codes | 52 |
+| Regions | 9 |
+| Queue-entry years | 1995–2025 |
+| Source data through | 2025-12-31 |
 
-The full commercial buyer kit is distributed separately. It is intentionally excluded from this public GitHub repository.
+## Use cases
 
-For product information and support, contact **support@italtitudesdataset.zohodesk.in**.
+- Historical interconnection queue and project-pipeline research.
+- Technology mix analysis across solar, wind, battery storage and other generation resources.
+- Regional, state/area and transmission-provider comparisons.
+- Queue-entry, withdrawal and operational-status trend analysis.
+- Capacity-field exploration and data-engineering / dashboard prototyping.
+- Academic and policy research using a dated, source-attributed historical extract.
+
+## Important interpretation limits
+
+- A queue request is an application/study process, **not** proof of permitting, financing, construction or commercial operation.
+- Queue MW is not available grid capacity, deliverable capacity or guaranteed generation.
+- Proposed online dates can change.
+- The source covers transmission-connected generation requests; load interconnection and distribution-connected / behind-the-meter projects are outside this stated scope.
+- Project-name and developer fields are missing for many records. Review the quality report before analysis.
+- This is a static historical extract, not a live queue-status feed.
+
+## Documentation
+
+- [Data dictionary](DATA_DICTIONARY.md)
+- [Data quality report](DATA_QUALITY_REPORT.md)
+- [Source and methodology](SOURCE_AND_METHODOLOGY.md)
+- [License and attribution](LICENSE)
+- [Buyer usage guide](BUYER_GUIDE.md)
+- [Python analysis notebook](notebooks/US_Energy_Utilities_Queue_Analysis.ipynb)
+- [Changelog](CHANGELOG.md)
+
+## Source and attribution
+
+Lawrence Berkeley National Laboratory and GridTracker, *Queued Up: 2026 Edition* (May 2026).
+
+- [LBNL publication](https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics)
+- [LBNL Queues resource](https://emp.lbl.gov/queues)
+
+Suggested attribution: “Source: Lawrence Berkeley National Laboratory and GridTracker, *Queued Up* data file (2026 edition). CC BY 4.0. Reformatted and packaged by IT Altitudes Inc.” See [LICENSE](LICENSE).
+
+## Full dataset and support
+
+The complete 38,201-record buyer kit is distributed separately: [View the full dataset product](https://italtitudes.gumroad.com/l/jzrbp).
+
+Support: **support@italtitudesdataset.zohodesk.in**
 
 ---
 
-Prepared by **IT Altitudes Inc.**
+Prepared by **IT Altitudes Inc.** This is an independent compilation and packaging; no affiliation with or endorsement by LBNL, GridTracker, the U.S. Department of Energy or any transmission provider is implied.
