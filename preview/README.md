@@ -1,5 +1,14 @@
-# 30-Row Buyer Preview
+# Free 30-Row Buyer Preview
 
-This folder contains the same 30 sample records in Excel, CSV and JSON formats. The sample is drawn from the 38,201-record LBNL/GridTracker interconnection queue extract and is provided for schema and content evaluation. It is not a statistical sample and is not the full commercial dataset.
+This folder is reserved for the public 30-row buyer preview of the full US Energy & Utilities Interconnection Queue Dataset (2026 edition).
 
-See the repository README, Data Dictionary, Data Quality Report and License for scope and attribution.
+**Preview formats:** Excel, CSV and JSON.
+
+The preview is for reviewing schema, field names and representative source records. It is not a statistically representative sample and must not be used to infer full-dataset distributions.
+
+The complete 38,201-record buyer kit is sold separately and is not included in this repository.
+
+## Publication status
+
+The exact approved 30-row preview files have not yet been committed to this folder. They should be uploaded here before download links are advertised in the main README.
+
