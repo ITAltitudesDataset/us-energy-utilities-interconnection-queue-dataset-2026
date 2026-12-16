@@ -1,6 +1,6 @@
 <div align="center">
 
-![IT Altitudes — US Energy & Utilities Interconnection Queue Dataset 2026](assets/github-banner.jpg)
+![IT Altitudes — US Energy & Utilities Interconnection Queue Dataset 2026](assets/github-banner.svg)
 
 # US Energy & Utilities Interconnection Queue Dataset — 2026 Edition
 
@@ -28,9 +28,7 @@ This repository describes the full commercial dataset and provides a limited **3
 
 The `preview/` folder contains the same 30 sample records in Excel, CSV and JSON. The sample is for schema and content evaluation; it is not a statistical sample and does not represent the complete dataset.
 
-- [Excel preview](preview/US_Energy_Utilities_30_Row_Preview.xlsx)
-- [CSV preview](preview/US_Energy_Utilities_30_Row_Preview.csv)
-- [JSON preview](preview/US_Energy_Utilities_30_Row_Preview.json)
+The preview folder currently contains its publication guide. The approved 30-row Excel, CSV and JSON files must be uploaded there before direct download links are advertised. The final commercial buyer kit is not included.
 
 ## Dataset facts
 
@@ -70,6 +68,9 @@ The `preview/` folder contains the same 30 sample records in Excel, CSV and JSON
 - [License and attribution](LICENSE)
 - [Buyer usage guide](BUYER_GUIDE.md)
 - [Python analysis notebook](notebooks/US_Energy_Utilities_Queue_Analysis.ipynb)
+- [Notebook instructions](notebooks/README.md)
+- [Visual assets](VISUALS.md)
+- [Citation metadata](CITATION.cff)
 - [Changelog](CHANGELOG.md)
 
 ## Source and attribution
@@ -80,6 +81,18 @@ Lawrence Berkeley National Laboratory and GridTracker, *Queued Up: 2026 Edition*
 - [LBNL Queues resource](https://emp.lbl.gov/queues)
 
 Suggested attribution: “Source: Lawrence Berkeley National Laboratory and GridTracker, *Queued Up* data file (2026 edition). CC BY 4.0. Reformatted and packaged by IT Altitudes Inc.” See [LICENSE](LICENSE).
+
+## Python analysis and reproducibility
+
+Start with the [30-row preview analysis notebook](notebooks/US_Energy_Utilities_Queue_Analysis.ipynb). It creates schema, missingness, technology and geography summaries when the preview CSV is available. The notebook deliberately analyzes only the 30-row preview; it does not claim full-set distributions. See [notebook setup](notebooks/README.md) and [requirements.txt](requirements.txt).
+
+## Explore other IT Altitudes datasets
+
+- [Global Tariff Realignment Dataset preview](https://github.com/ITAltitudesDataset/Global-Tariff-Realignment-Dataset-Preview)
+- [Geothermal Electricity Capacity Dataset](https://github.com/ITAltitudesDataset/geothermal-electricity-capacity-dataset)
+- [US Area Codes Dataset preview](https://github.com/ITAltitudesDataset/us-area-codes-dataset-preview)
+- [SEC Form S-1 IPO Filing Dataset preview](https://github.com/ITAltitudesDataset/sec-s1-ipo-filing-dataset-preview)
+- [Global Logistics Performance Dataset preview](https://github.com/ITAltitudesDataset/global-logistics-performance-dataset-preview)
 
 ## Full dataset and support
 
