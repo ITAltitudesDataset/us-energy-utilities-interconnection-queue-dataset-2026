@@ -1,0 +1,15 @@
+# License and Source Attribution
+
+## Underlying source data
+
+The underlying LBNL / GridTracker *Queued Up: 2026 Edition* data is identified in the buyer package as available under the Creative Commons Attribution 4.0 International license (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . Reuse must comply with the license and any applicable source notices.
+
+Suggested attribution: “Source: Lawrence Berkeley National Laboratory and GridTracker, *Queued Up* data file (2026 edition). CC BY 4.0. Reformatted and packaged by IT Altitudes Inc.”
+
+## IT Altitudes materials
+
+The original source data remains subject to its source license. IT Altitudes-authored documentation, notebook code, formatting and branding are provided for this repository's public educational and evaluation use. This notice does not claim exclusive ownership of the underlying source data or remove third-party rights.
+
+## No warranty
+
+The repository is provided as-is, without warranty. Users are responsible for verifying source terms and suitability for their intended use.
